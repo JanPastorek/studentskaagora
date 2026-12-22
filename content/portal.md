@@ -246,19 +246,19 @@ timeline:
         [Otvoriť](https://dn790002.ca.archive.org/0/items/NietzscheTruthLiesInANonmoralSense1873/Nietzsche%20-%20Truth%20%26%20Lies%20in%20a%20Nonmoral%20Sense%20%281873%29.pdf)
     spatnaVazba: >-
       https://docs.google.com/forms/d/e/1FAIpQLSf15ZkhONOhMtCNnJ3vaErpYWdrqzmD7uJ9UTNzJDBNuGeJdA/viewform
-  - typ: tutorial
-     - typ: seminar
+  - typ: seminar
     cislo: '2'
     nazov: Emergencia
     vedie: Jaroslav Varchola
     datum: '2026-01-14'
     termin: 14. 1. 2026 o 17:30
     anotacia: >-
-      Čo ak celok nie je len súčtom svojich častí, ale prináša niečo úplne nové? P. W. Anderson v texte More Is Different   skúma, ako z komplexity vznikajú nové vlastnosti a prečo niekedy na pochopenie celku nestačí poznať jeho jednotlivé časti.
+      Čo ak celok nie je len súčtom svojich častí, ale prináša niečo úplne nové? P. W. Anderson v texte More Is Different          skúma, ako z komplexity vznikajú nové vlastnosti a prečo niekedy na pochopenie celku nestačí poznať jeho jednotlivé          časti.
     texty:
       - >-
-        Anderson, P. W. (1972). More is different: Broken symmetry and the nature of the hierarchical structure of science. *Science, 177*(4047), 393–396.
+        Anderson, P. W. (1972). More is different: Broken symmetry and the nature of the hierarchical structure of science.          *Science, 177*(4047), 393–396.
         [Otvoriť]([https://drive.google.com/drive/u/0/folders/1a4WzZRMPdlM8H20U2sf2wzd6os3fQW3a]cislo: '5'
+  - typ: tutorial
     nazov: Utrpenie
     datum: '2027-01-29'
     termin: týždeň 25. – 29. 1. 2027
@@ -293,7 +293,7 @@ timeline:
     spatnaVazba: >-
       https://docs.google.com/forms/d/e/1FAIpQLSdDLPXPFJ2JYtbKsAHLmQVkYXvLBeG1yYi_P3xOxbb49YTgRA/viewform
   - typ: seminar
-    cislo: '2'
+    cislo: '3'
     nazov: Existencia Boha
     vedie: Marián Janík
     datum: '2027-02-12'
@@ -471,7 +471,7 @@ timeline:
     spatnaVazba: >-
       https://docs.google.com/forms/d/e/1FAIpQLSeV4PAFngZYuynFAWocCSy6_4wLPZEpwA67sidKbkTkwk_SaQ/viewform
   - typ: seminar
-    cislo: '3'
+    cislo: '4'
     nazov: Osoba v bioetike
     vedie: Mária Kolesárová
     datum: '2027-04-23'
