@@ -257,7 +257,7 @@ timeline:
     texty:
       - >-
         Anderson, P. W. (1972). More is different: Broken symmetry and the nature of the hierarchical structure of science.          *Science, 177*(4047), 393–396.
-        [Otvoriť]([https://drive.google.com/drive/u/0/folders/1a4WzZRMPdlM8H20U2sf2wzd6os3fQW3a]cislo: '5'
+        [Otvoriť][https://drive.google.com/drive/u/0/folders/1a4WzZRMPdlM8H20U2sf2wzd6os3fQW3a]cislo: '6'
   - typ: tutorial
     nazov: Utrpenie
     datum: '2027-01-29'
