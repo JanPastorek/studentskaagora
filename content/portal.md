@@ -250,14 +250,14 @@ timeline:
     cislo: '2'
     nazov: Emergencia
     vedie: Jaroslav Varchola
-    datum: '2026-01-14'
+    datum: '2027-01-14'
     termin: 14. 1. 2026 o 17:30
     anotacia: >-
       Čo ak celok nie je len súčtom svojich častí, ale prináša niečo úplne nové? P. W. Anderson v texte More Is Different          skúma, ako z komplexity vznikajú nové vlastnosti a prečo niekedy na pochopenie celku nestačí poznať jeho jednotlivé          časti.
     texty:
       - >-
         Anderson, P. W. (1972). More is different: Broken symmetry and the nature of the hierarchical structure of science.          *Science, 177*(4047), 393–396.
-        [Otvoriť][https://drive.google.com/drive/u/0/folders/1a4WzZRMPdlM8H20U2sf2wzd6os3fQW3a]cislo: '6'
+        [Otvoriť](https://drive.google.com/drive/u/0/folders/1a4WzZRMPdlM8H20U2sf2wzd6os3fQW3a)
   - typ: tutorial
     nazov: Utrpenie
     datum: '2027-01-29'
